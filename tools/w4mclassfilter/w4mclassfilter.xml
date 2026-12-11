@@ -1,5 +1,9 @@
 <tool id="w4mclassfilter" name="W4m Data Subset" version="0.98.19">
     <description>Filter W4M data by values or metadata</description>
+    <edam_operations>
+        <edam_operation>operation_3695</edam_operation> <!-- Data filtering -->
+    </edam_operations>
+
     <requirements>
         <requirement type="package" version="4.0.3">r-base</requirement>
         <requirement type="package" version="1.1_5">r-batch</requirement>
